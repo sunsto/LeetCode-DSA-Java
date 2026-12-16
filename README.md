@@ -4,11 +4,16 @@ Daily LeetCode problem solving in Java, covering DSA concepts, algorithms, and o
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/sunsto/LeetCode-DSA-Java/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sunsto/LeetCode-DSA-Java/tree/main/Java/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
 ## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sunsto/LeetCode-DSA-Java/tree/main/Java/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/sunsto/LeetCode-DSA-Java/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
