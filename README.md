@@ -20,4 +20,16 @@ Daily LeetCode problem solving in Java, covering DSA concepts, algorithms, and o
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/sunsto/LeetCode-DSA-Java/tree/master/0009-palindrome-number) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sunsto/LeetCode-DSA-Java/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sunsto/LeetCode-DSA-Java/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sunsto/LeetCode-DSA-Java/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
